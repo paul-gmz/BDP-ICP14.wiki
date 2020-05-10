@@ -1,6 +1,6 @@
 # ICP 14 (Apache Spark MLIB)
 ## Introduction
-MLib is Apache Spark's scalable machine learning library. In this ICP, I applied different machine learning algorithm using Mlib on different data sets. Few categories of machine learning algorithm are classification - predict class from observations, clustering - group observations into meaningful groups, regression - predict value from observations. In this ICP, i applied naive bayes, decision tree, random forest, kmeans clustering, linear regression and logistics regression algorithms.
+MLib is Apache Spark's scalable machine learning library. In this ICP, I applied different machine learning algorithms using Mlib on different data sets. Few categories of machine learning algorithm are classification - predict class from observations, clustering - group observations into meaningful groups, regression - predict value from observations. In this ICP, i applied naive bayes, decision tree, random forest, kmeans clustering, linear regression and logistics regression algorithms.
 
 ### Input
 * Loading adult dataset and creating data-frame. Also changing the schema (casting string to integer for number cols). After that i am creating train and test dataset. 
